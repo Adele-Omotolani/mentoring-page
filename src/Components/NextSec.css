@@ -1,0 +1,119 @@
+.nextSecHolder{
+    height: 600px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.upText{
+    height: 200px;
+    width: 550px;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    & h4{
+        font-size: 15px;
+        font-family: "Poppins", sans-serif;
+        color: #1E88E5;
+        font-weight: 600;
+    }
+    & h1{
+        font-size: 36px;
+        font-family: "Poppins", sans-serif;
+        color: #05264E;
+        font-weight: 700;
+    }
+    & p{
+        font-size: 16px;
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        color: #6D7EA1;
+        font-weight: 500;
+    }
+}
+.downText{
+    height:250px;
+    width: 85%;
+    /* background-color: green; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    & .textBox{
+        height: 250px;
+        width: 340px;
+        /* background-color:yellow; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        & h3{
+            font-size: 20px;
+            font-family: "Poppins", sans-serif;
+            color: #05264E;
+            font-weight: 700;
+        }
+        & p{
+            font-size: 16px;
+            text-align: center;
+            color: #6D7EA1;
+            font-weight: 400;
+        }
+    }
+    & .lineImg1{
+        height: 180px;
+        width: 250px;
+        /* background-color: blueviolet; */
+        position:absolute;
+        /* z-index: 99999999; */
+        left: 240px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        & img{
+            width: 100%;
+            object-fit: contain;
+        }
+    }
+    & .lineImg2{
+        height: 180px;
+        width: 250px;
+        /* background-color: blueviolet; */
+        position:absolute;
+        /* z-index: 99999999; */
+        left: 655px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        & img{
+            width: 100%;
+            object-fit: contain;
+        }
+    }
+}
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid grey;
+}
+.imgCircle{
+    height: 85px;
+    width: 85px;
+    border-radius: 50px;
+    background-color: #1E88E5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

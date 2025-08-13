@@ -1,0 +1,26 @@
+An error is a problem or mistake that happens in your code, which stops your program from running correctly.
+
+ Types of Errors
+1. Syntax Errors
+These happen when the rules (syntax) of the language are broken.
+
+
+2. Runtime Errors
+These happen while the program is running.
+ Think: Code starts running but crashes at some point.
+These happen when the code runs fine, but the output/result is wrong.
+ Think: Your code does the wrong thing without crashing.
+
+ 4. Type Errors
+These happen when a value is used in the wrong way or wrong type (especially in TypeScript).
+
+5. Reference Errors
+These happen when you use a variable that hasn't been defined.
+
+6. Range Errors
+These happen when a number is outside an allowed range.
+
+7. Eval Errors (rare)
+Related to the eval() function (used to run code from a string). These errors happen when eval() fails.
+
+Not common and often discouraged for security reasons.

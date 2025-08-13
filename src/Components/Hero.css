@@ -1,0 +1,108 @@
+.hero{
+    height: 560.5px;
+    width: 100%;
+    background-image: url("../assets/banner-img.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 80px;
+    
+}
+.herobg{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.658);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.text{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    
+    & h1{
+        width: 800px;
+        font-size: 54px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        text-align: center;
+        color: white;
+        line-height: 65px;
+    }
+
+    & p{
+        font-weight: 500;
+        color: white;
+        font-size: 16px;
+        font-family: "Poppins", sans-serif;
+    }
+}
+.inputs{
+    height: 80px;
+    width: 800px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first{
+    height: 55px;
+    width: 250px;
+    background-color: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    & input{
+        height: 100%;
+        width: 75%;
+        border: none;
+        outline: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-family: "Poppins", sans-serif;
+        /* background-color: green; */
+    }
+}
+input::placeholder{
+    font-size: 14px;
+    color: grey;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+}
+.second{
+    height: 55px;
+    width: 470px;
+    background-color: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    & input{
+        height: 100%;
+        width: 85%;
+        border: none;
+        outline: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-family: "Poppins", sans-serif;
+        /* background-color: green; */
+    }
+}
+.search{
+    height: 55px;
+    width: 55px;
+    border-radius: 50px;
+    background-color:#1E88E5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
